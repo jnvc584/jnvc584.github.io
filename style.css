@@ -1,0 +1,17 @@
+body {
+    background: #ade;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+#main {
+    background-color: #fff;
+    padding: 20px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #000;
+}
+a {
+    color: #0bb;
+}
