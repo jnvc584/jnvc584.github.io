@@ -1,0 +1,41 @@
+* {
+    font-family: '新宋体';
+}
+body {
+    background: #ade;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+#root {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#main {
+    background-color: #fff;
+    padding: 20px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #000;
+    max-width: 700px;
+}
+#footnote {
+    position: absolute;
+    box-sizing: border-box;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: #0bb;
+}
+#footnote p {
+    color: #fff;
+    text-align: center;
+}
+a {
+    color: #0bb;
+}
+.dc p{
+    text-indent: 2em;
+}
